@@ -33,7 +33,7 @@ public class CameraController : MonoBehaviour
     public Quaternion newRotation;
     public Vector3 newZoom;
 
-    public CameraLimits cameraLimits = new CameraLimits();
+    public CameraLimits cameraLimits;
 
     void Start()
     {
